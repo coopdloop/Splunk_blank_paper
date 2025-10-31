@@ -4,11 +4,16 @@ A comprehensive, production-ready framework for implementing data tagging, event
 
 ## 🚀 Quick Start
 
-This repository provides everything needed to onboard and validate data in Splunk indexes: `netops`, `netauth`, `osnix`, and `netfw`.
+This repository provides everything needed to onboard and validate data across **7 Splunk indexes**:
+- **Core**: `netfw`, `netauth`, `osnix`, `netops`
+- **Secondary**: `ib_dns_capture`, `ib_syslog`
+- **Default**: `main`
 
-**⏱️ Timeline**: 50-60 hours over 8 weeks
+**⏱️ Timeline**: 50-60 hours over 8 weeks (start with 4 core indexes, extend to all 7)
 **👥 Team Size**: 2-3 people recommended
 **📊 First Results**: Week 2 (data profiling complete)
+
+**📖 New to these indexes?** Start with [INDEX_REFERENCE.md](INDEX_REFERENCE.md) for descriptions and use cases.
 
 ## What's Included
 
@@ -266,6 +271,14 @@ See the "For Beginners" section in any guide for concepts explanation.
 **Version**: 1.0
 **Status**: Production Ready ✅
 **Last Updated**: October 2025
-**Indexes**: netops, netauth, osnix, netfw
-**Effort**: 50-60 hours over 8 weeks
+**Indexes**: netfw, netauth, osnix, netops, main, ib_dns_capture, ib_syslog
+**Effort**: 50-60 hours over 8 weeks (core 4 indexes) / 60-80 hours (all 7 indexes)
 **Team**: 2-3 people recommended
+
+---
+
+## Index-Specific Guides
+
+For detailed information about each index, see [INDEX_REFERENCE.md](INDEX_REFERENCE.md).
+
+**Start there** if you're unsure which index to focus on or what data belongs where.

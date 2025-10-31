@@ -16,7 +16,7 @@ Use this template to document each event type discovered in your indexes.
 - Example: netfw_001, netauth_traffic_allowed, osnix_process_fail
 
 **Index**: [INDEX]
-- Which index contains these events: netfw, netauth, osnix, netops
+- Which index contains these events: netfw, netauth, osnix, netops, main, ib_dns_capture, ib_syslog
 
 **Frequency**: [% of index or events/day]
 - Example: "5% of events in netfw" or "50,000 events/day"

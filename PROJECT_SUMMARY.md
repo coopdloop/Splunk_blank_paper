@@ -110,7 +110,7 @@ Ready for automation utilities (scripts/README.md provides details)
 - **5 Dashboard Templates**: XML with complete dashboards
 
 ### Coverage
-- **4 Indexes**: netfw, netauth, osnix, netops
+- **4 Indexes**: netfw, netauth, osnix, netops, main, ib_dns_capture, ib_syslog
 - **25+ Event Types**: Defined across all indexes
 - **200+ Fields**: Documented with standardization
 - **45+ Tags**: Pre-defined with taxonomy

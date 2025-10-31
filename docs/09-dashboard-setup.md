@@ -555,7 +555,7 @@ index=_internal group=default earliest=-24h alert_actions=*
         <search>
           <query>
 | rest /services/data/indexes status=active
-| search title IN (netfw, netauth, osnix, netops)
+| search title IN (netfw, netauth, osnix, netops, main, ib_dns_capture, ib_syslog)
 | table title, current_size_mb
 | timechart sum(current_size_mb) by title
           </query>
